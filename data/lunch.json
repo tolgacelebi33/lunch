@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 05:10",
+  "updated_at": "2026-11-30 17:49",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -129,7 +129,9 @@
           "dishes": [
             "Persiljejärpar, gräddsås, potatis & lingon",
             "Lax med potatis & hollandaisesås",
-            "Veckans Vego: Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg"
+            "Veckans Vego: Vegolasagne med keso",
+            "Veckans Pasta: Kyckling med mustig salviasås",
+            "Veckans Sallad: Laxröra med ägg"
           ],
           "source_url": "https://limmaredsvardshus.se/",
           "week": 49
@@ -138,7 +140,9 @@
           "verified": true,
           "dishes": [
             "Pytt i panna med stekt ägg & rödbetor",
-            "Veckans Vego: Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg"
+            "Veckans Vego: Vegolasagne med keso",
+            "Veckans Pasta: Kyckling med mustig salviasås",
+            "Veckans Sallad: Laxröra med ägg"
           ],
           "source_url": "https://limmaredsvardshus.se/",
           "week": 49
@@ -147,7 +151,9 @@
           "verified": true,
           "dishes": [
             "Jultallrik – Jansson, köttbullar, prinskorv, sill & ägghalva",
-            "Veckans Vego: Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg"
+            "Veckans Vego: Vegolasagne med keso",
+            "Veckans Pasta: Kyckling med mustig salviasås",
+            "Veckans Sallad: Laxröra med ägg"
           ],
           "source_url": "https://limmaredsvardshus.se/",
           "week": 49
@@ -157,7 +163,9 @@
           "dishes": [
             "Västkustsoppa med bärpaj & vaniljsås",
             "Nötköttgryta med potatis",
-            "Veckans Vego: Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg"
+            "Veckans Vego: Vegolasagne med keso",
+            "Veckans Pasta: Kyckling med mustig salviasås",
+            "Veckans Sallad: Laxröra med ägg"
           ],
           "source_url": "https://limmaredsvardshus.se/",
           "week": 49
@@ -166,8 +174,10 @@
           "verified": true,
           "dishes": [
             "Revben med rostad potatis & äppelmos",
-            "Veckans Vego : Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg",
-            "Veckans Vego: Vegolasagne med keso Veckans Pasta : Kyckling med mustig salviasås Veckans Sallad : Laxröra med ägg"
+            "Veckans Vego : Vegolasagne med keso",
+            "Veckans Pasta : Kyckling med mustig salviasås",
+            "Veckans Sallad : Laxröra med ägg",
+            "Veckans Vego: Vegolasagne med keso"
           ],
           "source_url": "https://limmaredsvardshus.se/",
           "week": 49
@@ -530,7 +540,8 @@
     "lunchhornan: ok (5 days)",
     "tessitura: ok (5 days)",
     "Kabyssen thursday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
-    "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)"
+    "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
+    "Limmareds Wärdshus friday: 7 rader hittade, klippt till 5 (kontrollera källan manuellt)"
   ],
   "week_monday": "2026-11-30",
   "distance_note": "Körtider och sträckor är uppskattningar från Verkstadsvägen 1, Dalstorp (OpenStreetMap, bil, utan trafik)."
