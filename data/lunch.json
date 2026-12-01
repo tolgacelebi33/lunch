@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 21:11",
+  "updated_at": "2026-12-01 11:42",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -532,7 +532,7 @@
   ],
   "iso_week": 49,
   "update_log": [
-    "glasets: ok (4 days, html)",
+    "glasets: current week 49 not found",
     "kabyssen: ok (5 days, pdf-text)",
     "sangbergs: ok (5 days)",
     "limmared: ok (5 days)",
