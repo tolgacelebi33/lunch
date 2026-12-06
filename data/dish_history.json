@@ -4192,6 +4192,13 @@
     },
     {
       "date": "2026-12-07",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Kryddig korvgryta med ris"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "restaurant": "La Tessitura",
       "dishes": [
         "Salmonealla griglialax (Grillad lax) – vitvin & citronsås – grönkål – haricots",
@@ -4246,6 +4253,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Stekt fläsk med raggmunk och lingon",
+        "L2: Chili con carne med ris (gf, mf)"
       ]
     },
     {
@@ -4310,6 +4325,16 @@
     },
     {
       "date": "2026-12-09",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Långbakad julskinka med brysselkål",
+        "och kokt potatis (gf, mf)",
+        "L2: Gulaschsoppa + pannkaka, sylt och",
+        "grädde"
+      ]
+    },
+    {
+      "date": "2026-12-09",
       "restaurant": "La Tessitura",
       "dishes": [
         "Toskansk högrevsgryta – örter – rödvin – san marzanotomater– potatispuré",
@@ -4369,6 +4394,17 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Kabyssen´s panerade schnitzel med",
+        "ugnsbakad potatis, pommes, grönsaker",
+        "och bearnaisesås",
+        "L2: Kabyssen´s panerade kyckling med",
+        "ugnsbakad potatis, pommes, grönsaker"
       ]
     },
     {
@@ -4437,6 +4473,17 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "Stekt lax med citronsås och",
+        "potatisgratäng",
+        "Veckans pasta: Veckans sallad",
+        "Bacon/svamp",
+        "Kebab"
       ]
     },
     {
