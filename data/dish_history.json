@@ -4192,6 +4192,15 @@
     },
     {
       "date": "2026-12-07",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Salmonealla griglialax (Grillad lax) – vitvin & citronsås – grönkål – haricots",
+        "verts– paprika – potatis",
+        "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+      ]
+    },
+    {
+      "date": "2026-12-07",
       "restaurant": "Limmareds Wärdshus",
       "dishes": [
         "Lasagne",
@@ -4237,6 +4246,16 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Ugnsstekt kotlettrad – tomat, lök & rosésallad – timjan & honungssky",
+        "–",
+        "rostade rotfrukter",
+        "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
       ]
     },
     {
@@ -4287,6 +4306,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Toskansk högrevsgryta – örter – rödvin – san marzanotomater– potatispuré",
+        "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
       ]
     },
     {
@@ -4346,6 +4373,15 @@
     },
     {
       "date": "2026-12-10",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Färsbiff med pancetta& salvia – champinjoner – vitvin – grädde – smashed",
+        "potatoes– parmesanost",
+        "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+      ]
+    },
+    {
+      "date": "2026-12-10",
       "restaurant": "Limmareds Wärdshus",
       "dishes": [
         "Ärtsoppa med pannkakor, sylt & grädde Kasslerpanna med ris",
@@ -4401,6 +4437,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Kalkonbröstfilé – gräddsås – gelé – pressgurka – kokt potatis",
+        "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
       ]
     },
     {

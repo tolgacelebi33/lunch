@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 23:41",
+  "updated_at": "2026-12-06 19:42",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -333,44 +333,53 @@
       "source_url": "https://www.latessitura.se/",
       "menu": {
         "monday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Salmonealla griglialax (Grillad lax) – vitvin & citronsås – grönkål – haricots",
+            "verts– paprika – potatis",
+            "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 49,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 49 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 50
         },
         "tuesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Ugnsstekt kotlettrad – tomat, lök & rosésallad – timjan & honungssky",
+            "–",
+            "rostade rotfrukter",
+            "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 49,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 49 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 50
         },
         "wednesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Toskansk högrevsgryta – örter – rödvin – san marzanotomater– potatispuré",
+            "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 49,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 49 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 50
         },
         "thursday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Färsbiff med pancetta& salvia – champinjoner – vitvin – grädde – smashed",
+            "potatoes– parmesanost",
+            "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 49,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 49 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 50
         },
         "friday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Kalkonbröstfilé – gräddsås – gelé – pressgurka – kokt potatis",
+            "Veckans speciale: Pasta al pollo – kyckling – vitlök – zucchini – tomat – grädde"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 49,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 49 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 50
         }
       },
       "drive_min": 28,
@@ -517,8 +526,8 @@
     "limmared: ok (5 days)",
     "tullens: ok (5 days)",
     "lunchhornan: ok (5 days)",
-    "tessitura: current week 50 not found in menu PDF",
-    "sanering: 10 gammal dag/dagar dolda (kunde inte uppdateras till vecka 50)",
+    "tessitura: ok (5 days)",
+    "sanering: 5 gammal dag/dagar dolda (kunde inte uppdateras till vecka 50)",
     "Limmareds Wärdshus tuesday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)"
   ],
   "week_monday": "2026-12-07",
