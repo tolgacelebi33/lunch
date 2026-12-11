@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 13:00",
+  "updated_at": "2026-12-11 22:54",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -541,13 +541,12 @@
     "glasets: ok (4 days, ocr:http://glasetshuslimmared.se/wp-content/uploads/2026/12/M-v50-scaled.jpg)",
     "kabyssen: ok (5 days, pdf-text)",
     "sangbergs: ok (5 days)",
-    "limmared: ok (5 days)",
+    "limmared: vecka 50 not found",
     "tullens: ok (5 days)",
-    "lunchhornan: ok (5 days)",
+    "lunchhornan: vecka 50 not found",
     "tessitura: ok (5 days)",
     "Kabyssen thursday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)",
-    "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
-    "Limmareds Wärdshus tuesday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)"
+    "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)"
   ],
   "week_monday": "2026-12-07",
   "distance_note": "Körtider och sträckor är uppskattningar från Verkstadsvägen 1, Dalstorp (OpenStreetMap, bil, utan trafik)."
