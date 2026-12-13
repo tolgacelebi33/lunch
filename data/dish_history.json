@@ -4563,6 +4563,15 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Benfri kotlett med pepparsås och potatisgratäng",
+        "Fiskgratäng med broccoli och kokt potatis",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "restaurant": "Glasets Hus",
       "dishes": [
@@ -4593,6 +4602,15 @@
         "Stekt fläsk med löksås",
         "Lunchkorv med stekt potatis, räkröra",
         "Övrigt: Pasta: Pastagratäng med kyckling · Vegetariskt: Fylldpaprika · Sallad: Grekisk bondsallad / Tonfisksallad"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Korvstroganoff serveras med jasminris",
+        "Stekt strömming med skirat smör, lingonsylt och potatismos",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     },
     {
@@ -4633,6 +4651,15 @@
       "restaurant": "Orkidé Thai",
       "dishes": [
         "Lunchbuffé (thailändska & kinesiska rätter, varierat innehåll)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Isterband med lingonsylt, rödbetor och persiljestuvad potatis",
+        "Sesampanerad spättafilé med skagensås och kokt potatis",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     },
     {
@@ -4679,6 +4706,15 @@
       ]
     },
     {
+      "date": "2026-12-17",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Biff a la lindström med gräddsås, lingonsylt, ärtor och stekt potatis",
+        "Ungsstekt laxfilé med citronmajonnäs och kokt potatis",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "restaurant": "Glasets Hus",
       "dishes": [
@@ -4717,6 +4753,15 @@
       "restaurant": "Orkidé Thai",
       "dishes": [
         "Lunchbuffé (thailändska & kinesiska rätter, varierat innehåll)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Schnitzel med klassiska tillbehör och stekt potatis",
+        "Panerad spättafilé med dillmajonnäs och kokt potatis",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     }
   ]
