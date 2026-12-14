@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:57",
+  "updated_at": "2026-12-14 11:41",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -530,7 +530,7 @@
   ],
   "iso_week": 51,
   "update_log": [
-    "glasets: ok (4 days, html)",
+    "glasets: HTTP Error 429: Too Many Requests",
     "kabyssen: ok (5 days, pdf-text)",
     "sangbergs: ok (5 days)",
     "limmared: ok (5 days)",
