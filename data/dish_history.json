@@ -4545,6 +4545,14 @@
     },
     {
       "date": "2026-12-14",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: ”Currywurst” med pommes eller",
+        "potatissallad (gf, mf)"
+      ]
+    },
+    {
+      "date": "2026-12-14",
       "restaurant": "La Tessitura",
       "dishes": [
         "Pannbiff – rödvinssås– haricots verts– sockerärtor – grönkål – rostade",
@@ -4596,6 +4604,14 @@
     },
     {
       "date": "2026-12-15",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Biff a la Lindström med potatismos",
+        "och lingon (gf)"
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "restaurant": "La Tessitura",
       "dishes": [
         "Pulled chickenpå foccacia– srirashamajo– pickladlök – parmesanost – pommes",
@@ -4642,6 +4658,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Kycklingcurry med ris (gf, mf)",
+        "L2: Soljanka + pannkaka, sylt och grädde"
       ]
     },
     {
@@ -4703,6 +4727,17 @@
     },
     {
       "date": "2026-12-17",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "L1: Kabyssen´s panerade schnitzel med",
+        "potatisgratäng, klyftpotatis, grönsaker",
+        "och rödvinssås",
+        "L2: Kabyssen´s panerade kyckling med",
+        "potatisgratäng, klyftpotatis, grönsaker"
+      ]
+    },
+    {
+      "date": "2026-12-17",
       "restaurant": "La Tessitura",
       "dishes": [
         "Marinerad grillad fläskytterfilé – tomat – chili – grönsaker – rostad potatis",
@@ -4759,6 +4794,17 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "restaurant": "Kabyssen",
+      "dishes": [
+        "Tempurapanerad sej med sötsursås och",
+        "ris",
+        "Veckans pasta: Veckans sallad",
+        "Strimlad julskinka",
+        "Tonfisk"
       ]
     },
     {

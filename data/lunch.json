@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 02:50",
+  "updated_at": "2026-12-14 07:24",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -11,44 +11,55 @@
       "source_url": "https://kabyssen-dalstorp.se/rezepte",
       "menu": {
         "wednesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "L1: Kycklingcurry med ris (gf, mf)",
+            "L2: Soljanka + pannkaka, sylt och grädde"
+          ],
           "source_url": "https://kabyssen-dalstorp.se/rezepte",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "monday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "L1: ”Currywurst” med pommes eller",
+            "potatissallad (gf, mf)"
+          ],
           "source_url": "https://kabyssen-dalstorp.se/rezepte",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "tuesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "L1: Biff a la Lindström med potatismos",
+            "och lingon (gf)"
+          ],
           "source_url": "https://kabyssen-dalstorp.se/rezepte",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "thursday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "L1: Kabyssen´s panerade schnitzel med",
+            "potatisgratäng, klyftpotatis, grönsaker",
+            "och rödvinssås",
+            "L2: Kabyssen´s panerade kyckling med",
+            "potatisgratäng, klyftpotatis, grönsaker"
+          ],
           "source_url": "https://kabyssen-dalstorp.se/rezepte",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "friday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Tempurapanerad sej med sötsursås och",
+            "ris",
+            "Veckans pasta: Veckans sallad",
+            "Strimlad julskinka",
+            "Tonfisk"
+          ],
           "source_url": "https://kabyssen-dalstorp.se/rezepte",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         }
       },
       "drive_min": 2,
@@ -518,13 +529,15 @@
   "iso_week": 51,
   "update_log": [
     "glasets: ok (4 days, html)",
-    "kabyssen: <urlopen error [Errno 101] Network is unreachable>",
+    "kabyssen: ok (5 days, pdf-text)",
     "sangbergs: no current-week menu parsed",
     "limmared: ok (5 days)",
-    "tullens: <urlopen error [Errno 101] Network is unreachable>",
+    "tullens: ok (5 days)",
     "lunchhornan: ok (5 days)",
     "tessitura: ok (5 days)",
-    "sanering: 10 gammal dag/dagar dolda (kunde inte uppdateras till vecka 51)",
+    "sanering: 5 gammal dag/dagar dolda (kunde inte uppdateras till vecka 51)",
+    "Kabyssen thursday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)",
+    "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
     "Limmareds Wärdshus friday: 7 rader hittade, klippt till 5 (kontrollera källan manuellt)"
   ],
   "week_monday": "2026-12-14",
