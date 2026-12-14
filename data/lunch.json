@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 07:24",
+  "updated_at": "2026-12-14 10:57",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -245,44 +245,46 @@
       "source_url": "https://www.sangbergs.se/lunchmeny",
       "menu": {
         "wednesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Julbordslunch 325"
+          ],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "monday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Korvstroganoff serveras med kokt ris"
+          ],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "tuesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Fläskkotlett på ben från Limmareds säteri serveras med klyftpotatis och pepparsås"
+          ],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "thursday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Julbordslunch 325"
+          ],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "friday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Bakad fläsksida serveras med potatismos, rödkål och gräddsky",
+            "Garamasala serveras med ris",
+            "Kycklinggryta med soltorkade tomater, basilika och vitlök serveras med ris"
+          ],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         }
       },
       "drive_min": 21,
@@ -530,12 +532,11 @@
   "update_log": [
     "glasets: ok (4 days, html)",
     "kabyssen: ok (5 days, pdf-text)",
-    "sangbergs: no current-week menu parsed",
+    "sangbergs: ok (5 days)",
     "limmared: ok (5 days)",
     "tullens: ok (5 days)",
     "lunchhornan: ok (5 days)",
     "tessitura: ok (5 days)",
-    "sanering: 5 gammal dag/dagar dolda (kunde inte uppdateras till vecka 51)",
     "Kabyssen thursday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)",
     "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
     "Limmareds Wärdshus friday: 7 rader hittade, klippt till 5 (kontrollera källan manuellt)"

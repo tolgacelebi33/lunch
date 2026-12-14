@@ -4538,6 +4538,13 @@
     },
     {
       "date": "2026-12-14",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Korvstroganoff serveras med kokt ris"
+      ]
+    },
+    {
+      "date": "2026-12-14",
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
@@ -4586,6 +4593,13 @@
         "Benfri kotlett med pepparsås och potatisgratäng",
         "Fiskgratäng med broccoli och kokt potatis",
         "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Fläskkotlett på ben från Limmareds säteri serveras med klyftpotatis och pepparsås"
       ]
     },
     {
@@ -4644,6 +4658,13 @@
         "Korvstroganoff serveras med jasminris",
         "Stekt strömming med skirat smör, lingonsylt och potatismos",
         "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Julbordslunch 325"
       ]
     },
     {
@@ -4709,6 +4730,13 @@
         "Isterband med lingonsylt, rödbetor och persiljestuvad potatis",
         "Sesampanerad spättafilé med skagensås och kokt potatis",
         "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Julbordslunch 325"
       ]
     },
     {
@@ -4780,6 +4808,15 @@
         "Biff a la lindström med gräddsås, lingonsylt, ärtor och stekt potatis",
         "Ungsstekt laxfilé med citronmajonnäs och kokt potatis",
         "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Bakad fläsksida serveras med potatismos, rödkål och gräddsky",
+        "Garamasala serveras med ris",
+        "Kycklinggryta med soltorkade tomater, basilika och vitlök serveras med ris"
       ]
     },
     {
