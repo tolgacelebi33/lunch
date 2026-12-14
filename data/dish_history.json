@@ -4545,6 +4545,15 @@
     },
     {
       "date": "2026-12-14",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Pannbiff – rödvinssås– haricots verts– sockerärtor – grönkål – rostade",
+        "rotfrukter",
+        "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+      ]
+    },
+    {
+      "date": "2026-12-14",
       "restaurant": "Limmareds Wärdshus",
       "dishes": [
         "Spaghetti med köttfärssås",
@@ -4587,6 +4596,14 @@
     },
     {
       "date": "2026-12-15",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Pulled chickenpå foccacia– srirashamajo– pickladlök – parmesanost – pommes",
+        "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "restaurant": "Limmareds Wärdshus",
       "dishes": [
         "Jultallrik – Jansson, köttbullar, prinskorv, sill & ägghalva",
@@ -4625,6 +4642,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Fiskgryta – lax – kolja – vitvin – grädde – pickladfänkål – kokt potatis",
+        "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
       ]
     },
     {
@@ -4678,6 +4703,14 @@
     },
     {
       "date": "2026-12-17",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Marinerad grillad fläskytterfilé – tomat – chili – grönsaker – rostad potatis",
+        "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+      ]
+    },
+    {
+      "date": "2026-12-17",
       "restaurant": "Limmareds Wärdshus",
       "dishes": [
         "Cowboysoppa (köttfärs) med rabarberpaj & vaniljsås",
@@ -4726,6 +4759,14 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Wallenbergare – skirat smör– lingon – ärtor – potatispuré",
+        "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 07:24",
+  "updated_at": "2026-12-14 02:50",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -333,44 +333,50 @@
       "source_url": "https://www.latessitura.se/",
       "menu": {
         "monday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Pannbiff – rödvinssås– haricots verts– sockerärtor – grönkål – rostade",
+            "rotfrukter",
+            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "tuesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Pulled chickenpå foccacia– srirashamajo– pickladlök – parmesanost – pommes",
+            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "wednesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Fiskgryta – lax – kolja – vitvin – grädde – pickladfänkål – kokt potatis",
+            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "thursday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Marinerad grillad fläskytterfilé – tomat – chili – grönsaker – rostad potatis",
+            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         },
         "friday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Wallenbergare – skirat smör– lingon – ärtor – potatispuré",
+            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 50,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 50 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 51
         }
       },
       "drive_min": 28,
@@ -512,13 +518,13 @@
   "iso_week": 51,
   "update_log": [
     "glasets: ok (4 days, html)",
-    "kabyssen: current week 51 not found in menu PDF",
+    "kabyssen: <urlopen error [Errno 101] Network is unreachable>",
     "sangbergs: no current-week menu parsed",
     "limmared: ok (5 days)",
-    "tullens: ok (5 days)",
+    "tullens: <urlopen error [Errno 101] Network is unreachable>",
     "lunchhornan: ok (5 days)",
-    "tessitura: current week 51 not found in menu PDF",
-    "sanering: 15 gammal dag/dagar dolda (kunde inte uppdateras till vecka 51)",
+    "tessitura: ok (5 days)",
+    "sanering: 10 gammal dag/dagar dolda (kunde inte uppdateras till vecka 51)",
     "Limmareds Wärdshus friday: 7 rader hittade, klippt till 5 (kontrollera källan manuellt)"
   ],
   "week_monday": "2026-12-14",
