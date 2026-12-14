@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:41",
+  "updated_at": "2026-12-14 23:24",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -191,14 +191,15 @@
       "town": "Limmared",
       "price": "Lunch + café",
       "lunch_time": "09.00–16.00",
-      "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
+      "source_url": "https://glasetshuslimmared.se/lunch/",
       "menu": {
         "wednesday": {
           "verified": true,
           "dishes": [
-            "Kålpudding serveras med kokt potatis, gräddsås & lingonsylt LF + GF"
+            "Kalpudding serveras med kokt",
+            "pGtatrts,- graddsas & lingomsyla"
           ],
-          "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
+          "source_url": "https://glasetshuslimmared.se/lunch/",
           "week": 51
         },
         "monday": {
@@ -209,25 +210,31 @@
         "tuesday": {
           "verified": true,
           "dishes": [
-            "Kycklingcurry gryta serveras med ris LF + GF"
+            "Kycklinggryta med curry med ris"
           ],
-          "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
+          "source_url": "https://glasetshuslimmared.se/lunch/",
           "week": 51
         },
         "thursday": {
           "verified": true,
           "dishes": [
-            "Stekt fläsk serveras med potatismos, stekt lök och lingonsylt GF + LF"
+            "Stekt flask serveras med potatismos,",
+            "stekt Lök och mL ingons yt",
+            "Ay) x",
+            "Barn 0-2 AR GRATIS, 3-7 AR 95KR, 8-12 AR 195KR",
+            "JULBORDET SERVERAS MELLAN 12.00-15.00"
           ],
-          "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
+          "source_url": "https://glasetshuslimmared.se/lunch/",
           "week": 51
         },
         "friday": {
           "verified": true,
           "dishes": [
-            "Lilla Julbordet"
+            "till söndag serverar vi inte a la carte",
+            "\"Vi använder narproducerade råvaror och svenskt kött i största möjliga man.”",
+            "ma: Vid allergi, frågor om köttets ursprung eller önskemål - fråga sa hjälper vi dig!"
           ],
-          "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
+          "source_url": "https://glasetshuslimmared.se/lunch/",
           "week": 51
         }
       },
@@ -530,7 +537,7 @@
   ],
   "iso_week": 51,
   "update_log": [
-    "glasets: HTTP Error 429: Too Many Requests",
+    "glasets: ok (4 days, ocr:http://glasetshuslimmared.se/wp-content/uploads/2026/12/M-v51-scaled.jpg)",
     "kabyssen: ok (5 days, pdf-text)",
     "sangbergs: ok (5 days)",
     "limmared: ok (5 days)",
