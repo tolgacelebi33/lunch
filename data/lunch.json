@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:59",
+  "updated_at": "2026-12-15 17:45",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -355,9 +355,9 @@
         "monday": {
           "verified": true,
           "dishes": [
-            "Pannbiff – rödvinssås– haricots verts– sockerärtor – grönkål – rostade",
+            "Pannbiff – rödvinssås – haricots verts– sockerärtor – grönkål – rostade",
             "rotfrukter",
-            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+            "Veckans speciale: Pasta – bacon – vitlök – grädde – parmesanost"
           ],
           "source_url": "https://www.latessitura.se/",
           "week": 51
@@ -366,7 +366,7 @@
           "verified": true,
           "dishes": [
             "Pulled chickenpå foccacia– srirashamajo– pickladlök – parmesanost – pommes",
-            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+            "Veckans speciale: Pasta – bacon – vitlök – grädde – parmesanost"
           ],
           "source_url": "https://www.latessitura.se/",
           "week": 51
@@ -374,8 +374,8 @@
         "wednesday": {
           "verified": true,
           "dishes": [
-            "Fiskgryta – lax – kolja – vitvin – grädde – pickladfänkål – kokt potatis",
-            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+            "Marinerad grillad fläskytterfilé – tomat – chili – grönsaker – rostad potatis",
+            "Veckans speciale: Pasta – bacon – vitlök – grädde – parmesanost"
           ],
           "source_url": "https://www.latessitura.se/",
           "week": 51
@@ -383,8 +383,8 @@
         "thursday": {
           "verified": true,
           "dishes": [
-            "Marinerad grillad fläskytterfilé – tomat – chili – grönsaker – rostad potatis",
-            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+            "Fiskgryta – lax – kolja – vitvin – grädde – pickladfänkål – kokt potatis",
+            "Veckans speciale: Pasta – bacon – vitlök – grädde – parmesanost"
           ],
           "source_url": "https://www.latessitura.se/",
           "week": 51
@@ -392,8 +392,8 @@
         "friday": {
           "verified": true,
           "dishes": [
-            "Wallenbergare – skirat smör– lingon – ärtor – potatispuré",
-            "Veckans speciale: Patsa– bacon– vitlök – grädde – parmesanost"
+            "Wallenbergare – skirat smör – lingon – ärtor – potatispuré",
+            "Veckans speciale: Pasta – bacon – vitlök – grädde – parmesanost"
           ],
           "source_url": "https://www.latessitura.se/",
           "week": 51
@@ -543,7 +543,7 @@
     "limmared: ok (5 days)",
     "tullens: ok (5 days)",
     "lunchhornan: ok (5 days)",
-    "tessitura: HTTP Error 503: Service Unavailable",
+    "tessitura: ok (5 days)",
     "Kabyssen thursday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)",
     "Kabyssen friday: 8 rader hittade, klippt till 5 (kontrollera källan manuellt)",
     "Limmareds Wärdshus friday: 7 rader hittade, klippt till 5 (kontrollera källan manuellt)"
