@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:54",
+  "updated_at": "2026-12-21 17:49",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -499,7 +499,7 @@
   ],
   "iso_week": 52,
   "update_log": [
-    "glasets: HTTP Error 429: Too Many Requests",
+    "glasets: current week 52 not found",
     "kabyssen: current week 52 not found in menu PDF",
     "sangbergs: ok (3 days)",
     "limmared: ok (2 days)",
