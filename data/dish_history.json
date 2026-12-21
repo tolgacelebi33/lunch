@@ -4897,6 +4897,13 @@
     },
     {
       "date": "2026-12-21",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Säteriets korv serveras med potatismos och stuvad grönkål"
+      ]
+    },
+    {
+      "date": "2026-12-21",
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
@@ -4909,6 +4916,24 @@
         "Isterband med dillstuvad potatis",
         "Veckans Vego: Pasta pesto med tomat, oliver & fetaost Veckans Pasta : med konfettisås",
         "Veckans Sallad: Pastasallad med lax"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "restaurant": "Lunchhörnan",
+      "dishes": [
+        "Gräddkokta färsbiffar med potatismos",
+        "Panerad fisk med skagenröra",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Kålpudding serveras med lingonsylt, gräddsås och kokt potatis",
+        "Panerad spättafilé med remouladsås och kokt potatis",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     },
     {
@@ -4937,6 +4962,30 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "restaurant": "Lunchhörnan",
+      "dishes": [
+        "Jullunch (enklare julbord)",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "Högrevsostburgare med pommes",
+        "Stekt strömming med skirat smör, lingonsylt och potatismos",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "Jul STÄNGT Vi öppnar åter den 7/1"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "restaurant": "Glasets Hus",
       "dishes": [
@@ -4952,9 +5001,34 @@
     },
     {
       "date": "2026-12-23",
+      "restaurant": "Lunchhörnan",
+      "dishes": [
+        "STÄNGT",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
+      ]
+    },
+    {
+      "date": "2026-12-23",
       "restaurant": "Orkidé Thai",
       "dishes": [
         "Lunchbuffé (thailändska & kinesiska rätter, varierat innehåll)"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "STÄNGT",
+        "STÄNGT",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "restaurant": "Centralen / Sångbergs",
+      "dishes": [
+        "JULAFTON STÄNGT!",
+        "God Jul!"
       ]
     },
     {
@@ -4982,9 +5056,27 @@
     },
     {
       "date": "2026-12-24",
+      "restaurant": "Lunchhörnan",
+      "dishes": [
+        "JULAFTON",
+        "STÄNGT",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "restaurant": "Orkidé Thai",
       "dishes": [
         "Lunchbuffé (thailändska & kinesiska rätter, varierat innehåll)"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "STÄNGT",
+        "GOD JUL",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     },
     {
@@ -5003,9 +5095,27 @@
     },
     {
       "date": "2026-12-25",
+      "restaurant": "Lunchhörnan",
+      "dishes": [
+        "JULDAGEN",
+        "STÄNGT",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
+      ]
+    },
+    {
+      "date": "2026-12-25",
       "restaurant": "Orkidé Thai",
       "dishes": [
         "Lunchbuffé (thailändska & kinesiska rätter, varierat innehåll)"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "restaurant": "Tullens Restaurang & Sportbar",
+      "dishes": [
+        "INGEN LUNCH",
+        "ÖPPNAR KL 16:00",
+        "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
       ]
     }
   ]
