@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 13:37",
+  "updated_at": "2026-12-22 15:57",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -504,7 +504,7 @@
     "sangbergs: ok (3 days)",
     "limmared: ok (2 days)",
     "tullens: ok (5 days)",
-    "lunchhornan: ok (5 days)",
+    "lunchhornan: vecka 52 not found",
     "tessitura: menu PDF found for current week but no weekdays could be parsed",
     "sanering: 14 gammal dag/dagar dolda (kunde inte uppdateras till vecka 52)",
     "Limmareds Wärdshus tuesday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)"
