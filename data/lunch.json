@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:44",
+  "updated_at": "2026-12-26 21:06",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -121,36 +121,28 @@
           "message": "Senast bekräftade uppgift gällde vecka 51 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "monday": {
-          "verified": true,
-          "dishes": [
-            "Isterband med dillstuvad potatis",
-            "Veckans Vego: Pasta pesto med tomat, oliver & fetaost Veckans Pasta : med konfettisås",
-            "Veckans Sallad: Pastasallad med lax"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://limmaredsvardshus.se/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "tuesday": {
-          "verified": true,
-          "dishes": [
-            "Panerad fisk med potatis & remouladsås",
-            "VI ÖNSKAR ER EN GOD JUL & GOTT NYTT ÅR!",
-            "Vi öppnar återigen för lunchservering 7/1",
-            "Veckans Vego : Pasta pesto med tomat, oliver & fetaost Veckans Pasta : med konfettisås",
-            "Veckans Vego: Pasta pesto med tomat, oliver & fetaost Veckans Pasta : med konfettisås"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://limmaredsvardshus.se/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "thursday": {
-          "verified": true,
-          "dishes": [
-            "– Fredag 10.00 – 20.00",
-            "Veckans Vego: Pasta pesto med tomat, oliver & fetaost Veckans Pasta : med konfettisås",
-            "Veckans Sallad: Pastasallad med lax"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://limmaredsvardshus.se/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "friday": {
           "verified": false,
@@ -176,10 +168,10 @@
         "wednesday": {
           "verified": true,
           "dishes": [
-            "Kasja Wargs julrester"
+            "Buffé – Julmustkyckling serveras med kokt potatis alt ris"
           ],
           "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
-          "week": 52
+          "week": 53
         },
         "monday": {
           "verified": false,
@@ -189,26 +181,26 @@
         "tuesday": {
           "verified": true,
           "dishes": [
-            "Lilla Julbordet"
+            "Buffé – Lutfisk & julkorv serveras med kokt potatis, vitsås och gröna ärtor"
           ],
           "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
-          "week": 52
+          "week": 53
         },
         "thursday": {
           "verified": true,
           "dishes": [
-            "JULAFTON – STÄNGT"
+            "STÄNGT – NYÅRSAFTON"
           ],
           "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
-          "week": 52
+          "week": 53
         },
         "friday": {
           "verified": true,
           "dishes": [
-            "JULDAGEN – STÄNGT"
+            "STÄNGT – NYÅRSDAGEN"
           ],
           "source_url": "https://glasetshuslimmared.se/nasta-vecka/",
-          "week": 52
+          "week": 53
         }
       },
       "drive_min": 18,
@@ -225,20 +217,20 @@
       "source_url": "https://www.sangbergs.se/lunchmeny",
       "menu": {
         "wednesday": {
-          "verified": true,
-          "dishes": [
-            "Jul STÄNGT Vi öppnar åter den 7/1"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "monday": {
-          "verified": true,
-          "dishes": [
-            "Säteriets korv serveras med potatismos och stuvad grönkål"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "tuesday": {
           "verified": false,
@@ -249,13 +241,12 @@
           "message": "Senast bekräftade uppgift gällde vecka 51 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "thursday": {
-          "verified": true,
-          "dishes": [
-            "JULAFTON STÄNGT!",
-            "God Jul!"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://www.sangbergs.se/lunchmeny",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "friday": {
           "verified": false,
@@ -381,52 +372,52 @@
         "monday": {
           "verified": true,
           "dishes": [
-            "Kålpudding serveras med lingonsylt, gräddsås och kokt potatis",
-            "Panerad spättafilé med remouladsås och kokt potatis",
+            "Pannbiff med stekt lök, gräddsås, lingonsylt, ärtor och stekt potatis",
+            "Panerad spättafilé med dillmajonnäs och kokt potatis",
             "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
           ],
           "source_url": "https://tullensrestaurangsportbar.se/",
-          "week": 52
+          "week": 53
         },
         "tuesday": {
           "verified": true,
           "dishes": [
-            "Högrevsostburgare med pommes",
+            "Fläsknoisetter med rosépepparsås och potatisgratäng",
             "Stekt strömming med skirat smör, lingonsylt och potatismos",
             "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
           ],
           "source_url": "https://tullensrestaurangsportbar.se/",
-          "week": 52
+          "week": 53
         },
         "wednesday": {
           "verified": true,
           "dishes": [
-            "STÄNGT",
-            "STÄNGT",
+            "Marinerad kycklingfilé med timjansås och stekt potatis",
+            "Ungsstek laxfilé med kall limesås, serveras med kokt potatis",
             "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
           ],
           "source_url": "https://tullensrestaurangsportbar.se/",
-          "week": 52
+          "week": 53
         },
         "thursday": {
           "verified": true,
           "dishes": [
-            "STÄNGT",
-            "GOD JUL",
+            "Högrevsostburgare med pommes",
+            "Panerad spättafilé med örtsås och kokt potatis",
             "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
           ],
           "source_url": "https://tullensrestaurangsportbar.se/",
-          "week": 52
+          "week": 53
         },
         "friday": {
           "verified": true,
           "dishes": [
             "INGEN LUNCH",
-            "ÖPPNAR KL 16:00",
+            "ÖPPNAR KL 15:00",
             "Övrigt: Pasta: Pasta Bolognese · Sallad: Grekisk sallad · Vegetarisk: Grönsaksbiff med tzatziki"
           ],
           "source_url": "https://tullensrestaurangsportbar.se/",
-          "week": 52
+          "week": 53
         }
       },
       "drive_min": 29,
@@ -443,52 +434,44 @@
       "source_url": "https://lunchhornan.se/veckans-lunch/",
       "menu": {
         "monday": {
-          "verified": true,
-          "dishes": [
-            "Gräddkokta färsbiffar med potatismos",
-            "Panerad fisk med skagenröra",
-            "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://lunchhornan.se/veckans-lunch/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "tuesday": {
-          "verified": true,
-          "dishes": [
-            "Jullunch (enklare julbord)",
-            "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://lunchhornan.se/veckans-lunch/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "wednesday": {
-          "verified": true,
-          "dishes": [
-            "STÄNGT",
-            "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://lunchhornan.se/veckans-lunch/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "thursday": {
-          "verified": true,
-          "dishes": [
-            "JULAFTON",
-            "STÄNGT",
-            "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://lunchhornan.se/veckans-lunch/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         },
         "friday": {
-          "verified": true,
-          "dishes": [
-            "JULDAGEN",
-            "STÄNGT",
-            "Övrigt: Pasta: Pasta Bolognese · Sallad: Kycklingsallad med aioli"
-          ],
+          "verified": false,
+          "dishes": [],
           "source_url": "https://lunchhornan.se/veckans-lunch/",
-          "week": 52
+          "week": 52,
+          "status": "Ej uppdaterad denna vecka",
+          "message": "Senast bekräftade uppgift gällde vecka 52 och visas inte längre eftersom den inte gick att uppdatera."
         }
       },
       "drive_min": 33,
@@ -497,18 +480,17 @@
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Karlsn%C3%A4sv%C3%A4gen+7%2C+Ulricehamn+Sverige"
     }
   ],
-  "iso_week": 52,
+  "iso_week": 53,
   "update_log": [
-    "glasets: current week 52 not found",
-    "kabyssen: current week 52 not found in menu PDF",
-    "sangbergs: ok (3 days)",
-    "limmared: ok (2 days)",
+    "glasets: ok (4 days, html)",
+    "kabyssen: current week 53 not found in menu PDF",
+    "sangbergs: no current-week menu parsed",
+    "limmared: vecka 53 not found",
     "tullens: ok (5 days)",
-    "lunchhornan: vecka 52 not found",
-    "tessitura: menu PDF found for current week but no weekdays could be parsed",
-    "sanering: 14 gammal dag/dagar dolda (kunde inte uppdateras till vecka 52)",
-    "Limmareds Wärdshus tuesday: 6 rader hittade, klippt till 5 (kontrollera källan manuellt)"
+    "lunchhornan: vecka 53 not found",
+    "tessitura: current week 53 not found in menu PDF",
+    "sanering: 25 gammal dag/dagar dolda (kunde inte uppdateras till vecka 53)"
   ],
-  "week_monday": "2026-12-21",
+  "week_monday": "2026-12-28",
   "distance_note": "Körtider och sträckor är uppskattningar från Verkstadsvägen 1, Dalstorp (OpenStreetMap, bil, utan trafik)."
 }
