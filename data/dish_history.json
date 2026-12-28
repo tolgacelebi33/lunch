@@ -5127,6 +5127,14 @@
     },
     {
       "date": "2026-12-28",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Havets Wallenbergare – skirat smör– ärtor – potatismos",
+        "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
+      ]
+    },
+    {
+      "date": "2026-12-28",
       "restaurant": "Tullens Restaurang & Sportbar",
       "dishes": [
         "Pannbiff med stekt lök, gräddsås, lingonsylt, ärtor och stekt potatis",
@@ -5150,6 +5158,15 @@
     },
     {
       "date": "2026-12-29",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Cotoletta alla milanese”italiensk schnitzel” – tomat & löksallad –",
+        "gremolatasmör– parmesanost – potatis",
+        "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "restaurant": "Tullens Restaurang & Sportbar",
       "dishes": [
         "Fläsknoisetter med rosépepparsås och potatisgratäng",
@@ -5169,6 +5186,17 @@
       "restaurant": "Grillköket & Pizzeria",
       "dishes": [
         "Lunchmeny 120 kr (dagens rätt publiceras inte på deras sajt)"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "restaurant": "La Tessitura",
+      "dishes": [
+        "Pannbiff – stekt lök – rödvinssås – lingon – rostad potatis",
+        "Veckans sallad",
+        "Insalataconfromaggiodi capra” chèvresallad”– rostade betor – frön",
+        "– senapsvinegrett",
+        "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
       ]
     },
     {

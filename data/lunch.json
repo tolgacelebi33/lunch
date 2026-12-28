@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 03:50",
+  "updated_at": "2026-12-28 15:08",
   "timezone": "Europe/Stockholm",
   "restaurants": [
     {
@@ -316,28 +316,35 @@
       "source_url": "https://www.latessitura.se/",
       "menu": {
         "monday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Havets Wallenbergare – skirat smör– ärtor – potatismos",
+            "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 51,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 51 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 53
         },
         "tuesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Cotoletta alla milanese”italiensk schnitzel” – tomat & löksallad –",
+            "gremolatasmör– parmesanost – potatis",
+            "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 51,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 51 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 53
         },
         "wednesday": {
-          "verified": false,
-          "dishes": [],
+          "verified": true,
+          "dishes": [
+            "Pannbiff – stekt lök – rödvinssås – lingon – rostad potatis",
+            "Veckans sallad",
+            "Insalataconfromaggiodi capra” chèvresallad”– rostade betor – frön",
+            "– senapsvinegrett",
+            "Veckans speciale: Rigatoni al ragu di polo – pasta – kyckling – vitlök – grädde – parmesanost"
+          ],
           "source_url": "https://www.latessitura.se/",
-          "week": 51,
-          "status": "Ej uppdaterad denna vecka",
-          "message": "Senast bekräftade uppgift gällde vecka 51 och visas inte längre eftersom den inte gick att uppdatera."
+          "week": 53
         },
         "thursday": {
           "verified": false,
@@ -482,14 +489,14 @@
   ],
   "iso_week": 53,
   "update_log": [
-    "glasets: HTTP Error 429: Too Many Requests",
+    "glasets: current week 53 not found",
     "kabyssen: current week 53 not found in menu PDF",
     "sangbergs: no current-week menu parsed",
     "limmared: vecka 53 not found",
     "tullens: ok (5 days)",
     "lunchhornan: vecka 53 not found",
-    "tessitura: current week 53 not found in menu PDF",
-    "sanering: 25 gammal dag/dagar dolda (kunde inte uppdateras till vecka 53)"
+    "tessitura: ok (3 days)",
+    "sanering: 22 gammal dag/dagar dolda (kunde inte uppdateras till vecka 53)"
   ],
   "week_monday": "2026-12-28",
   "distance_note": "Körtider och sträckor är uppskattningar från Verkstadsvägen 1, Dalstorp (OpenStreetMap, bil, utan trafik)."
